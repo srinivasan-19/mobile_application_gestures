@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">gestures</string>
+    <string name="double_tap">Double tap detected</string>
+    <string name="right_swipe">Right swipe detected</string>
+    <string name="left_swipe">Left swipe detected</string>
+</resources>
